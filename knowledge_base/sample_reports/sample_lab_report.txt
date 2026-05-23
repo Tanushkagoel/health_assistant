@@ -1,0 +1,25 @@
+City Health Clinic
+Laboratory Report
+
+Patient Name: Emily Carter
+Age: 29
+Date: 20-May-2026
+Referring Doctor: Dr. Sarah Williams
+
+Test Results:
+1. Hemoglobin: 13.2 g/dL (Normal: 12.0-15.5)
+2. WBC Count: 7,800 /uL (Normal: 4,000-11,000)
+3. Fasting Blood Sugar: 118 mg/dL (Slightly elevated)
+4. Total Cholesterol: 205 mg/dL (Borderline high)
+5. Vitamin D: 18 ng/mL (Deficient)
+
+Impression:
+- Mild hyperglycemia
+- Borderline cholesterol
+- Vitamin D deficiency
+
+Recommendations:
+- Follow a balanced diet and regular exercise
+- Repeat fasting blood sugar after 4 weeks
+- Start Vitamin D supplementation as prescribed
+- Follow-up with physician after 1 week

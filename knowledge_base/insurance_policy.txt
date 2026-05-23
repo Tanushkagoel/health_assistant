@@ -1,0 +1,17 @@
+City Health Clinic - Insurance Policy Summary
+
+Coverage:
+- Outpatient consultations are covered up to 80% after deductible.
+- Emergency visits are covered at 90%.
+- Prescription medicines require prior approval for non-generic brands.
+
+Deductible:
+- Individual deductible: $500 per year
+- Family deductible: $1200 per year
+
+Pre-authorization:
+Required for MRI, CT scans, and specialist referrals.
+
+Contact:
+Insurance desk: insurance@cityhealthclinic.com
+Phone: +1-800-555-0199

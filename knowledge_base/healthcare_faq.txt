@@ -1,0 +1,31 @@
+City Health Clinic - Patient FAQ
+
+Q: What are common symptoms of diabetes?
+A: Common symptoms include increased thirst, frequent urination, unexplained weight loss, fatigue, and blurred vision. Consult a doctor for diagnosis.
+
+Q: What are flu symptoms?
+A: Flu symptoms often include fever, cough, sore throat, body aches, and fatigue. Rest and hydration are important.
+
+Q: How do I book an appointment?
+A: You can book through the AI assistant by sharing your name, phone number, department, preferred date, and time slot.
+
+Q: Which departments are available?
+A: General medicine, cardiology, dermatology, dentistry, orthopedics, and pediatrics.
+
+Q: What are clinic hours?
+A: Monday to Saturday, 8:00 AM to 8:00 PM. Emergency support is available 24/7.
+
+Q: How do I cancel an appointment?
+A: Provide your appointment ID to cancel or reschedule through the assistant.
+
+Q: What should I bring for my first visit?
+A: Bring a valid ID, insurance card, list of current medications, and prior medical records if available.
+
+Q: Does the clinic support teleconsultation?
+A: Yes, teleconsultation is available for follow-ups and general consultations.
+
+Q: What is the refund policy?
+A: Cancellations made 24 hours before the appointment receive a full refund of consultation fees.
+
+Q: How can I get my lab report summary?
+A: Upload your lab report PDF or image in the chat and ask the assistant to summarize it.
